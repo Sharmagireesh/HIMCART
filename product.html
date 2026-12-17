@@ -30,6 +30,14 @@
 
       <!-- MOBILE -->
       <div class="row" id="mobile">
+        <div class="duo rv">
+          <div class="frame" data-lb="assets/screenshots/mobile-yield-field.jpg" data-group="product" data-caption="Mobile: real-time yield estimation, out in the field">
+            <img src="assets/screenshots/mobile-yield-field.jpg" alt="HimCart mobile real-time yield estimation" loading="lazy">
+          </div>
+          <div class="frame" data-lb="assets/screenshots/mobile-login.jpg" data-group="product" data-caption="Mobile: sign in to your HimCart terminal">
+            <img src="assets/screenshots/mobile-login.jpg" alt="HimCart mobile login screen" loading="lazy">
+          </div>
+        </div>
         <div>
           <div class="label rv"><b>01</b> Mobile app</div>
           <h2 class="rv">Count apples while you <span class="serif green">walk the rows.</span></h2>
@@ -42,18 +50,16 @@
           </ul>
           <div class="rv" style="margin-top:2rem"><span data-play></span></div>
         </div>
-        <div class="duo rv">
-          <div class="frame" data-lb="assets/screenshots/mobile-yield-field.jpg" data-group="product" data-caption="Mobile: real-time yield estimation, out in the field">
-            <img src="assets/screenshots/mobile-yield-field.jpg" alt="HimCart mobile real-time yield estimation" loading="lazy">
-          </div>
-          <div class="frame" data-lb="assets/screenshots/mobile-login.jpg" data-group="product" data-caption="Mobile: sign in to your HimCart terminal">
-            <img src="assets/screenshots/mobile-login.jpg" alt="HimCart mobile login screen" loading="lazy">
-          </div>
-        </div>
       </div>
 
       <!-- DESKTOP -->
-      <div class="row row--flip" id="desktop">
+      <div class="row" id="desktop">
+        <div class="rv">
+          <div class="frame" data-lb="assets/screenshots/desktop-vr-tour.jpg" data-group="product" data-caption="Desktop: VR Orchard Tour, Solan, July 2025 season">
+            <div class="chrome"><i></i><i></i><i></i></div>
+            <img src="assets/screenshots/desktop-vr-tour.jpg" alt="HimCart desktop VR Orchard Tour" loading="lazy">
+          </div>
+        </div>
         <div>
           <div class="label rv"><b>02</b> Desktop control center</div>
           <h2 class="rv">The whole season <span class="serif green">on one screen.</span></h2>
@@ -66,16 +72,18 @@
             <li><b>Live mandi rates</b>: Royal Delicious, Golden, Red Gold and box prices</li>
           </ul>
         </div>
-        <div class="rv">
-          <div class="frame" data-lb="assets/screenshots/desktop-vr-tour.jpg" data-group="product" data-caption="Desktop: VR Orchard Tour, Solan, July 2025 season">
-            <div class="chrome"><i></i><i></i><i></i></div>
-            <img src="assets/screenshots/desktop-vr-tour.jpg" alt="HimCart desktop VR Orchard Tour" loading="lazy">
-          </div>
-        </div>
       </div>
 
       <!-- WEB -->
       <div class="row" id="web">
+        <div class="panel rv" style="overflow:hidden">
+          <div class="mock-market" style="border-left:0">
+            <div class="mock-item"><div class="fruit"><img src="assets/apples/royal-delicious.jpg" alt="Royal Delicious apple" loading="lazy"></div><b>Royal Delicious</b><small>Grade A</small><em>₹125</em></div>
+            <div class="mock-item"><div class="fruit"><img src="assets/apples/golden-delicious.jpg" alt="Golden Delicious apple" loading="lazy"></div><b>Golden Delicious</b><small>Grade B</small><em>₹95</em></div>
+            <div class="mock-item"><div class="fruit"><img src="assets/apples/red-gold.jpg" alt="Red Gold apple" loading="lazy"></div><b>Red Gold</b><small>Grade A</small><em>₹88</em></div>
+            <p class="credit">Photos: <a href="https://commons.wikimedia.org/wiki/File:RedDelicious.jpg" target="_blank" rel="noopener">Hugowolf</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Apfel_Golden_Delicious_01_(fcm).jpg" target="_blank" rel="noopener">Frank C. Müller</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Red_Chief_(apple)_jm33430.jpg" target="_blank" rel="noopener">joergens.mi</a> (CC BY-SA 3.0), via Wikimedia Commons, cropped.</p>
+          </div>
+        </div>
         <div>
           <div class="label rv"><b>03</b> Web marketplace</div>
           <h2 class="rv">Let buyers see <span class="serif green">before they bargain.</span></h2>
@@ -85,13 +93,6 @@
             <li>3D product viewing and links to the VR orchard tour</li>
           </ul>
           <p class="rv" style="margin-top:1.6rem"><span class="soon">in development: launching on this site</span></p>
-        </div>
-        <div class="panel rv" style="overflow:hidden">
-          <div class="mock-market" style="border-left:0" aria-hidden="true">
-            <div class="mock-item"><div class="fruit"><span></span></div><b>Royal Delicious</b><small>Grade A</small><em>₹125</em></div>
-            <div class="mock-item g"><div class="fruit"><span></span></div><b>Golden Delicious</b><small>Grade B</small><em>₹95</em></div>
-            <div class="mock-item"><div class="fruit"><span></span></div><b>Red Gold</b><small>Grade A</small><em>₹88</em></div>
-          </div>
         </div>
       </div>
     </div>
@@ -108,17 +109,28 @@
         <p class="rv">Off-the-shelf models don't know Himachali varieties, mountain light or a canopy covered in hail net. So we collected our own images in the field and trained custom YOLOv5 models, exported to ONNX to run on ordinary laptops and phones.</p>
       </div>
 
-      <h3 class="rv" style="font-size:1.6rem;margin-bottom:.6rem">What the model sees</h3>
-      <p class="rv dim" style="max-width:620px;margin-bottom:1.6rem">Real detections from our apple model on orchard photos. Each box is one apple it found, including fruit partly hidden behind leaves or other apples.</p>
-      <div class="detect rv" style="margin-bottom:90px">
-        <figure data-lb="assets/screenshots/detection-1.jpg" data-group="detect" data-caption="Apple detection on a single branch: each apple boxed and counted, even the ones partly behind leaves.">
+      <div class="row row--detect" style="margin-bottom:70px">
+        <figure class="shot rv" data-lb="assets/screenshots/detection-1.jpg" data-group="detect" data-caption="Apple detection on a single branch: each apple boxed and counted, even the ones partly behind leaves.">
           <img src="assets/screenshots/detection-1.jpg" alt="Apple detection result with boxes around three apples on a branch" loading="lazy">
-          <figcaption><b>Single branch</b><span>YOLOv5 · detection</span></figcaption>
         </figure>
-        <figure data-lb="assets/screenshots/detection-2.jpg" data-group="detect" data-caption="Apple detection on a dense cluster: overlapping fruit is still picked up and counted.">
+        <div class="rv">
+          <div class="label"><b>A</b> What the model sees</div>
+          <h3 class="row__h3">One branch, every apple boxed.</h3>
+          <p>Real output from our apple model on an orchard photo. Each red box is one apple it found, including the two near the top that are half hidden behind leaves.</p>
+          <div class="tags" style="margin-top:1.2rem"><span class="tag">YOLOv5</span><span class="tag">on-device</span><span class="tag">partly hidden fruit</span></div>
+        </div>
+      </div>
+
+      <div class="row row--detect" style="margin-bottom:90px">
+        <figure class="shot rv" data-lb="assets/screenshots/detection-2.jpg" data-group="detect" data-caption="Apple detection on a dense cluster: overlapping fruit is still picked up and counted.">
           <img src="assets/screenshots/detection-2.jpg" alt="Apple detection result on a dense cluster of apples" loading="lazy">
-          <figcaption><b>Dense cluster</b><span>YOLOv5 · detection</span></figcaption>
         </figure>
+        <div class="rv">
+          <div class="label"><b>B</b> Dense clusters</div>
+          <h3 class="row__h3">Apples on top of apples.</h3>
+          <p>In a tight cluster the fruit overlaps, which is where counting by eye goes wrong. The model still separates the apples and adds them to the count, so the yield estimate holds up on heavy branches.</p>
+          <div class="tags" style="margin-top:1.2rem"><span class="tag">overlapping fruit</span><span class="tag">counted per box</span></div>
+        </div>
       </div>
 
       <div class="row" style="align-items:start">
