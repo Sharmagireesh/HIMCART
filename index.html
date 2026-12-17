@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HimCart: an extra pair of eyes for Himachal's apple orchards</title>
+  <meta name="description" content="HimCart counts apples, grades them A to D, spots scab and rot from a photo, and lets buyers walk your orchard in 360°. Built by Team Asterisk, ABVGIET Pragatinagar, Shimla.">
+  <meta name="theme-color" content="#0a0d0a">
+  <meta property="og:title" content="HimCart: AI for Himachal's apple orchards">
+  <meta property="og:image" content="assets/images/orchard.jpg">
+  <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Caveat:wght@500;600&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<header id="top"></header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__img"><img src="assets/images/orchard.jpg" alt="Apple trees heavy with red fruit in a Himachal orchard" fetchpriority="high"></div>
+    <div class="wrap">
+      <div class="hero__body">
+        <div class="hero__kicker rv"><i></i>Made in Shimla · for Himachal's apple growers</div>
+        <h1 class="rv rv-d1">An extra pair of eyes<br>for <span class="serif">every orchard.</span></h1>
+        <p class="hero__lead rv rv-d2">HimCart counts your apples, grades them A to D, spots scab and rot from a single photo, and lets a buyer in Delhi walk through your trees in 360°. It runs on your phone and your desktop, even when the network drops.</p>
+        <div class="hero__ctas rv rv-d3">
+          <span data-play></span>
+          <a class="btn" href="product.html">See how it works →</a>
+        </div>
+      </div>
+      <div class="facts rv">
+        <div class="fact"><strong><span data-total data-prefix="₹">₹0</span></strong><span>won in grants & prizes</span></div>
+        <div class="fact"><strong>Grand Finalist</strong><span>e-Yantra Innovation Challenge, IIT Bombay</span></div>
+        <div class="fact"><strong>A · B · C · D</strong><span>automatic quality grading</span></div>
+        <div class="fact"><strong>Offline-first</strong><span>AI runs on the device, no cloud needed</span></div>
+      </div>
+    </div>
+    <div class="hero__note" aria-hidden="true">
+      <span>the trees we<br>build this for</span>
+      <svg viewBox="0 0 60 60" fill="none" stroke-width="2" stroke-linecap="round"><path d="M6 50c10-4 22-14 30-30"/><path d="M28 18l9 1 1 9"/></svg>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="sec">
+    <div class="wrap story">
+      <div class="story__text">
+        <div class="label rv"><b>01</b> Why HimCart</div>
+        <h2 class="rv">Apple season in Himachal still runs on <span class="scribble">guesswork<svg viewBox="0 0 200 12" preserveAspectRatio="none"><path d="M2 8c30-6 60-6 95-2s70 2 101-4"/></svg></span>.</h2>
+        <p class="rv">Ask a grower how many boxes a block will give this year and you'll get a number made by eye. Scab gets noticed when the fruit is already marked. And a buyer three states away has to trust a phone photo, so he bargains hard.</p>
+        <p class="rv">We're three engineering students at ABVGIET Pragatinagar, right in the middle of Shimla's apple belt. HimCart is what we built to fix those three things: count the fruit, catch disease early, and let buyers see exactly what they're paying for.</p>
+        <div class="story__sign rv">
+          <div><span class="hand">Akshay, Gireesh &amp; Rudraksh</span><small>Team Asterisk · CSE, ABVGIET</small></div>
+        </div>
+      </div>
+      <figure class="polaroid story__photo rv" data-lb="assets/images/sensor-prototype.jpg" data-caption="Our first field sensor node: Arduino, temperature & humidity, light and soil sensors, and a radio, wired up in a shoebox.">
+        <img src="assets/images/sensor-prototype.jpg" alt="Arduino-based sensor prototype wired on a breadboard inside a cardboard box" loading="lazy">
+        <figcaption>sensor node v0. yes, it's a shoebox.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- WHAT IT DOES -->
+  <section class="sec sec--line">
+    <div class="wrap">
+      <div class="sec__head">
+        <div>
+          <div class="label rv"><b>02</b> What it does</div>
+          <h2 class="rv">Six jobs, <span class="serif green">one app.</span></h2>
+        </div>
+        <p class="rv">Everything here works from a photo, a video or a quick walk through the orchard. The AI runs on your own device, so a weak signal on the hillside doesn't stop you.</p>
+      </div>
+      <div class="caps">
+        <div class="cap rv"><span class="cap__n">01</span><h3>Count apples &amp; forecast yield</h3><div><p>Point the camera at a tree and HimCart counts the fruit live, then rolls it up into a harvest estimate for the block, down to the crate.</p><div class="tags"><span class="tag">YOLOv5</span><span class="tag">photo + video</span><span class="tag">real-time</span></div></div></div>
+        <div class="cap rv"><span class="cap__n">02</span><h3>Grade quality A to D</h3><div><p>Each apple is sorted into Grade A, B, C or D automatically, so sorting is consistent and you know what share of the crop is export quality.</p><div class="tags"><span class="tag">4 grades</span><span class="tag">crate-level</span></div></div></div>
+        <div class="cap rv"><span class="cap__n">03</span><h3>Diagnose disease from a photo</h3><div><p>Snap a leaf or fruit and get an answer in seconds: apple scab, black rot, cedar rust or physical punctures, before it spreads down the row.</p><div class="tags"><span class="tag">scab</span><span class="tag">black rot</span><span class="tag">cedar rust</span><span class="tag">punctures</span></div></div></div>
+        <div class="cap rv"><span class="cap__n">04</span><h3>Walk the orchard in VR</h3><div><p>A 360° digital twin of the orchard that a buyer can look around in from a browser, or in a Meta Quest headset. Seeing builds more trust than any WhatsApp photo.</p><div class="tags"><span class="tag">360° tour</span><span class="tag">Three.js</span><span class="tag">Meta Quest</span></div></div></div>
+        <div class="cap rv"><span class="cap__n">05</span><h3>Map, mandi rates &amp; weather</h3><div><p>Your orchard blocks on a map, live mandi prices for Royal Delicious, Golden and Red Gold, and the weather, all on one screen.</p><div class="tags"><span class="tag">GIS map</span><span class="tag">live mandi ticker</span><span class="tag">weather</span></div></div></div>
+        <div class="cap rv"><span class="cap__n">06</span><h3>Works offline, syncs later</h3><div><p>Data is stored encrypted on the device and synced to the cloud when you're back in range. Built for hills, not for city Wi-Fi.</p><div class="tags"><span class="tag">offline-first</span><span class="tag">encrypted</span><span class="tag">Firebase sync</span></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPS -->
+  <section class="sec sec--line" id="apps">
+    <div class="wrap">
+      <div class="sec__head">
+        <div>
+          <div class="label rv"><b>03</b> The apps</div>
+          <h2 class="rv">In the field, at the desk, <span class="serif green">and online.</span></h2>
+        </div>
+        <p class="rv">The mobile app goes into the orchard with you. The desktop control center does the heavy analysis. The web marketplace puts your produce in front of buyers.</p>
+      </div>
+
+      <div class="showcase">
+        <article class="panel panel--wide rv" id="desktop">
+          <div class="chrome"><i></i><i></i><i></i></div>
+          <div class="panel__shot" data-lb="assets/screenshots/desktop-vr-tour.jpg" data-group="apps" data-caption="HimCart Desktop: VR Orchard Tour of an orchard in Solan, with live mandi rates along the bottom.">
+            <img src="assets/screenshots/desktop-vr-tour.jpg" alt="HimCart desktop app showing the VR Orchard Tour" loading="lazy">
+          </div>
+          <div class="panel__body">
+            <div class="panel__kicker">Desktop · Windows</div>
+            <h3>The control center</h3>
+            <p>Overview, production, diseases, history, an orchard map and the VR tour, with live mandi rates running along the bottom. This is where the batch analysis happens.</p>
+            <div class="actions"><a class="textlink" href="product.html#desktop">Explore the desktop app →</a></div>
+          </div>
+        </article>
+
+        <article class="panel panel--phone rv rv-d1" id="mobile">
+          <div class="panel__shot" data-lb="assets/screenshots/mobile-yield-field.jpg" data-group="apps" data-caption="HimCart Mobile: real-time yield estimation, used in the field.">
+            <img src="assets/screenshots/mobile-yield-field.jpg" alt="Phone running HimCart's real-time yield estimation in an orchard" loading="lazy">
+          </div>
+          <div class="panel__body">
+            <div class="panel__kicker">Mobile · Android</div>
+            <h3>In your pocket</h3>
+            <p>Point, count, log. Live yield estimation, VR tours and your task list.</p>
+            <div class="actions"><span data-play></span></div>
+          </div>
+        </article>
+      </div>
+
+      <article class="panel panel--web rv" id="web">
+        <div class="panel__body">
+          <div class="panel__kicker">Web marketplace</div>
+          <h3>Sell what buyers can see</h3>
+          <p>Grower listings with graded produce and a 3D look at the fruit, so buyers and sellers start from the same picture.</p>
+          <div class="actions"><span class="soon">being built right now</span></div>
+        </div>
+        <div class="mock-market" aria-hidden="true">
+          <div class="mock-item"><div class="fruit"><span></span></div><b>Royal Delicious</b><small>Kotkhai · A</small><em>₹125</em></div>
+          <div class="mock-item g"><div class="fruit"><span></span></div><b>Golden Delicious</b><small>Kullu · B</small><em>₹95</em></div>
+          <div class="mock-item"><div class="fruit"><span></span></div><b>Red Gold</b><small>Solan · A</small><em>₹88</em></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- STACK -->
+  <section class="sec sec--line">
+    <div class="wrap stack">
+      <div>
+        <div class="label rv"><b>04</b> Under the hood</div>
+        <h2 class="rv">Real engineering, <span class="serif green">on cheap hardware.</span></h2>
+        <p class="rv">Our vision models are custom-trained on images we collected ourselves and run through ONNX Runtime directly on the device. Nothing has to go to a server first, which matters when you're standing on a slope with one bar of signal.</p>
+        <p class="rv">Alongside the apps we're prototyping low-cost field sensors for temperature, humidity, light and soil moisture that talk to each other over radio.</p>
+      </div>
+      <div class="stack__grid rv">
+        <div><small>Vision</small><b>YOLOv5 · Emgu.CV</b></div>
+        <div><small>Inference</small><b>ONNX Runtime, on-device</b></div>
+        <div><small>Desktop</small><b>.NET 8 · WPF</b></div>
+        <div><small>Mobile</small><b>React Native · Expo</b></div>
+        <div><small>3D / VR</small><b>Three.js · WebView2</b></div>
+        <div><small>Sync</small><b>Firebase, encrypted</b></div>
+        <div><small>Maps</small><b>GIS orchard mapping</b></div>
+        <div><small>Hardware</small><b>Arduino sensor nodes</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AWARDS -->
+  <section class="sec sec--line">
+    <div class="wrap awards">
+      <div>
+        <div class="label rv"><b>05</b> Along the way</div>
+        <div class="awards__big rv"><sup>₹</sup><span data-total>0</span></div>
+        <p class="awards__copy rv">in grants and prizes across <span data-award-count>9</span> competitions and showcases, from IIT Bombay to the Horticulture Department in Shimla.</p>
+        <a class="btn rv" href="achievements.html">See every achievement →</a>
+      </div>
+      <div class="pile" id="award-pile"></div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="wrap">
+    <div class="cta rv">
+      <div>
+        <h2>Try it on <span class="serif">your own trees.</span></h2>
+        <p>The Android app is on Google Play. If you're a grower, buyer, cooperative or just curious, come say hello.</p>
+      </div>
+      <div class="cta__btns">
+        <span data-play></span>
+        <a class="btn" href="contact.html">Talk to us</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="foot"></footer>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

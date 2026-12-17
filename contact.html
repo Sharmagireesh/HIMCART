@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Team &amp; Contact: HimCart</title>
+  <meta name="description" content="Meet Team Asterisk, the people behind HimCart at ABVGIET Pragatinagar, Shimla, and get in touch.">
+  <meta name="theme-color" content="#0a0d0a">
+  <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Caveat:wght@500;600&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+<header id="top"></header>
+
+<main>
+  <section class="pagehead">
+    <img class="pagehead__leaf" src="assets/images/logo.svg" alt="">
+    <div class="wrap">
+      <div class="label rv"><b>Team &amp; contact</b> Team Asterisk</div>
+      <h1 class="rv">Three of us, <span class="serif">one orchard problem.</span></h1>
+      <p class="rv">We're computer science students at ABVGIET Pragatinagar, Shimla. If you grow, buy or study apples, we'd really like to hear from you.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="label rv"><b>01</b> The team</div>
+      <div class="team" id="team"></div>
+    </div>
+  </section>
+
+  <section class="sec sec--line" id="write">
+    <div class="wrap contact">
+      <div>
+        <div class="label rv"><b>02</b> Say hello</div>
+        <h2 class="rv" style="font-size:clamp(2rem,4vw,3rem)">Growers, buyers, <span class="serif green">partners</span>: all welcome.</h2>
+        <p class="rv dim" style="font-size:1.08rem;margin-top:1rem">Want a demo of the desktop app, to pilot HimCart in your orchard, or to collaborate on research? Pick whatever's easiest.</p>
+        <div class="ways rv" id="ways"></div>
+      </div>
+
+      <form class="form rv rv-d1" id="contact-form" novalidate>
+        <h2>Write to us</h2>
+        <p>We usually reply within a couple of days.</p>
+        <div class="field">
+          <label>I'm a…</label>
+          <div class="chips">
+            <input type="radio" name="who" id="w1" value="Grower" checked><label for="w1">Grower</label>
+            <input type="radio" name="who" id="w2" value="Buyer / trader"><label for="w2">Buyer / trader</label>
+            <input type="radio" name="who" id="w3" value="Partner / investor"><label for="w3">Partner</label>
+            <input type="radio" name="who" id="w4" value="Student / researcher"><label for="w4">Student</label>
+          </div>
+        </div>
+        <div class="pair">
+          <div class="field"><label for="name">Name</label><input id="name" name="name" required autocomplete="name" placeholder="Your name"></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email" placeholder="you@example.com"></div>
+        </div>
+        <div class="field"><label for="phone">Phone <span style="text-transform:none">(optional)</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+91"></div>
+        <div class="field"><label for="message">Message</label><textarea id="message" name="message" required placeholder="Tell us about your orchard, or what you'd like to do with HimCart…"></textarea></div>
+        <button type="submit" class="btn btn--green">Send message</button>
+        <p class="form__status" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer id="foot"></footer>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

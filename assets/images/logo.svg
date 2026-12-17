@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 56" fill="none">
+  <defs>
+    <linearGradient id="hcLeaf" x1="20" y1="36" x2="60" y2="4" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2f8a3a"/>
+      <stop offset="1" stop-color="#6cc04a"/>
+    </linearGradient>
+  </defs>
+  <!-- cart handle + base -->
+  <path d="M3 9h8l8.5 27H52" stroke="#3f9b3f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- leaf basket -->
+  <path d="M17.5 35.5C17 18 33 5.5 61 3.5 59.5 22 46 35.5 17.5 35.5Z" fill="url(#hcLeaf)"/>
+  <path d="M20 34C31 26 44 16 58 6" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M29 27.5 27 17.5M36.5 22 35.5 12.5M43.5 17 43.5 9M29 27.5 41 29M36.5 22 49 22.5M43.5 17 54 15.5" stroke="#fff" stroke-width="1.3" stroke-linecap="round" opacity=".9"/>
+  <!-- orange-slice wheels -->
+  <g>
+    <circle cx="25" cy="46.5" r="7" fill="#e8781e"/>
+    <circle cx="25" cy="46.5" r="5.2" fill="#f7a23b"/>
+    <path d="M25 41.3v10.4M19.8 46.5h10.4M21.3 42.8l7.4 7.4M28.7 42.8l-7.4 7.4" stroke="#e8781e" stroke-width=".9"/>
+    <circle cx="43" cy="46.5" r="7" fill="#e8781e"/>
+    <circle cx="43" cy="46.5" r="5.2" fill="#f7a23b"/>
+    <path d="M43 41.3v10.4M37.8 46.5h10.4M39.3 42.8l7.4 7.4M46.7 42.8l-7.4 7.4" stroke="#e8781e" stroke-width=".9"/>
+  </g>
+</svg>
